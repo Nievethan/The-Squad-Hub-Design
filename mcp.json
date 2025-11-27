@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "example-server": {
+      "command": "node",
+      "args": ["path/to/server.js"],
+      "env": {}
+    },
+    "github": {
+        "command": "cmd",
+        "args": [
+          "/c",
+          "npx",
+          "-y",
+          "@smithery/cli@latest",
+          "run",
+          "@smithery-ai/github",
+          "--key",
+          "84e8301d-1ff6-40d5-9297-8fc332f3235a",
+          "--profile",
+          "proper-bison-vRluRu"
+        ]
+      }
+  }
+}
+
